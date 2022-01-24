@@ -3,8 +3,8 @@ This repo contains a Compendium that has custom maps and tiles for use in Foundr
 
 Included:
 - Maps
-    - Tor's versions with "loose" walls and lots of landscape walls and such to control sight lines
-    - Grimmash's maps with tighter walls and less line of sight manipulation 
+    - Tor's versions with "loose" walls and lots of landscape walls and such to control sight lines.  Also has tiles left in place for implementation of mods you can find in [[Optional Modules]].
+    - Grimmash's maps with tighter walls and less line of sight manipulation.  No dependency on any other modules and artifacts of dependency removed. 
 - Walls implemented within Foundry
 - Lighting implemented within Foundry
 - Tiles and variants for use in Foundry
