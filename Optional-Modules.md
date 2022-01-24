@@ -5,7 +5,7 @@ This list of mods is provided 'as is' based on Tor's input on what he thinks he 
 ## Visual
 [Token Magic FX](https://github.com/Feu-Secret/Tokenmagic): subtle animations on drawing objects
 
-## Walls and Triggers:
+## Walls and Triggers
 
 [Wonderwalls](https://github.com/kandashi/wonderwalls): visual indicator on wall type
 
