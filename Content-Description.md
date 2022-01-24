@@ -8,15 +8,18 @@ Included:
 - Walls implemented within Foundry
 - Lighting implemented within Foundry
 - Tiles and variants for use in Foundry
+- Miscellaneous Macros
 
 NOT included:
 - Monsters
 - Any text from the campaign book
 
 # Notes
-You will need to populate monsters, any mod triggers, etc.  That content strays too close to the WotC IP for us to safely include at this time.  Sorry!
+## Campaign Content
+You will need to populate monsters, any campaign related traps, journals, etc.  That content strays too close to the WotC IP for us to safely include at this time.  Sorry!
 
-Please review the walls.  The walling work was done by two GMs for their specific games and style.  Many rooms use Foundry's landscape walls heavily.  You may want these, or you may want to remove them.  It is recommended to move a token with sight around so you can see how the maps were set up, and make any needed change.
+## Wall Setup
+Please review the walls.  The walling work was done by two GMs for their specific games and style.  Many rooms use Foundry's landscape walls heavily.  You may want these, or you may want to remove them.  It is recommended to move a token with sight around so you can see how the maps were set up, and make any needed change.  There is an entry on the wiki that details the approaches used for the walls in both map versions.
 
 # Tile and Map Assets
 Art assets in this module are stored in four folders:
@@ -37,7 +40,7 @@ The bulk of the tile art in this module.  Please note some rooms have "stages", 
 ## Scene Note
 Various Miscellany
 
-# Teleporter Notes
+# Teleporter Tile Notes
 Various tiles in this module act as anchors fur use in any third party teleportation module of your choice.  Examples include the bridge tiles, stair tiles, and "beam me up" tiles.
 
 These are currently provided as is on the Tor version of maps.  Dependencies for teleportation or scene changing modules may come in future releases.  The current development plan is to include the tile, and then split the module into a "light" version containing only art assets, and a "heavy" version that includes more functionality as granted by third party modules.
