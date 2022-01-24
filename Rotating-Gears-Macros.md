@@ -17,3 +17,22 @@ new Sequence()
         .rotateIn(token3.data.rotation + 72, 2000,{ease: "easeInOutCubic",delay: -250})
     .play();
 ```
+
+Another version that targets tiles directly, you'll need to figure out your tile names:
+```
+let token1 = canvas.drawings.get("mMa1oXBgiu4NZtcq")
+let token2 = canvas.drawings.get("zEwVmZ4ByRE5uDYm")
+let token3 = canvas.drawings.get("zU6rNZriEQNvRWA3")
+
+new Sequence()
+   .animation()
+     .on(token1)
+     .rotateIn(218, 2000,{ease: "linear"})
+   .animation()
+     .on(token2)
+     .rotateIn(142, 2000,{ease: "linear"})
+   .animation()
+     .on(token3)
+     .rotateIn(233, 2000,{ease: "linear"})
+   .play();
+```
