@@ -34,19 +34,24 @@ This is a stylistic choice. I use it to limit the visual information available t
 Some walls are waiting for the DM to toggle the state of. Stone blocks that will lower into the floor, walls that close behind them, curtains that need to be pulled open — things that change the state of either movement or line of sight. The default is the starting position the players encounter the wall. 
 
 The stone blocks in the Maze of Death are up when the players arrive.
+
 ![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggl_1.png)
 
 The curtains need to be interacted with before they can be moved passed (I’m just increasing the tension of this interaction) and not allowing movement right through them as default. Also note I left I tiny gap between them so they can “shift” position their token to sneak a peak.
+
 ![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggl_2.png)
 
 Revolving room trap is a complicated wall situation, but essentially if the players come through the overhanging passage, the wall that the tomb guardian can see through needs to be “invisible” (as seen by the turquoise colour and icons).
+
 ![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggl_3.png)
 
 Once the players drop down, then that wall needs to be toggled to a solid state with one way line of sight, and the overhanging corridors walls need to be toggled to passable and invisible. The overhang tile can also be made invisible. 
 
 ### Aesthetic terrain walls
 Some terrain walls are just to help visualise the topology of the room. In the Crypt of the Sun Queen there’s no tactical “benefit” to the terrain walls, but I like the idea of visibly indicating that the sarcophagus is on a raised platform surrounded by steps. Just makes the map a little more 2.5D. 
+
 ![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/toa_a_1.png)
+
 Terrain walls require two walls to block line of sight. So those on the south side of the lower steps wouldn’t have line of sight to the northern lower steps behind the sarcophagus. 
 
 Again personal preference. 
