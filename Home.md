@@ -22,4 +22,9 @@ Welcome to the tors_tomb_of_the_nine_gods wiki!
 **MasterHawk** for feedback and help on various fiddly bits.
 
 **Others Who Deserve a Callout**
-ariakas, A Glitch, Huldan MeGroyn
+
+ariakas
+
+A Glitch
+
+Huldan MeGroyn
