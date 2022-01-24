@@ -25,11 +25,13 @@ The reason for this choice is to try and make the maps as readily valuable and a
 
 # Credits, Thanks and Acknowledgments
 
-**Tor** for making these maps and art assets, and some of the macros.  And for letting us use them.
+##Tor
+For making these maps and art assets, and some of the macros.  And for letting us use them.
 
-**MasterHawk** for feedback and help on various fiddly bits.
+## MasterHawk
+For lots of feedback and help on various fiddly bits.
 
-**Others Who Deserve a Callout**
+## Others Who Deserve a Callout
 
 ariakas
 
