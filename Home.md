@@ -4,24 +4,24 @@ Please be aware:  The main purpose of this module is to make the maps and tile a
 
 # Main Documentation Pages
 
-[[Installation]]
+[[Installation]] - How to install this
 
-[[Content Description]]
+[[Content Description]] - What is included
 
-[[Room Notes]]
+[[Room Notes]] - Individual room notes on the way tiles and assets work
 
-[[Walling Approaches]]
+[[Walling Approaches]] - Deep thoughts about designing walls on VTT maps
 
 # Bonus Content
 Provided, but not really supported at this time!  While many macros and other modules are provided as optional content in this module, those macros and modules are provided 'as is'.  This means it is largely an exercise for the end user to get those mods, make them work/play nice/stay up to date etc.  We provide some guidance on the other modules you could use, but we are not going to troubleshoot specific third party mod issues, as that is not something we have time to do and not something that is fair to other mod authors either!
 
 The reason for this choice is to try and make the maps as readily valuable and as robust as possible.  **Because these maps are awesome!** 
 
-[[Macros]]
+[[Macros]] - Mostly VFX stuff
 
-[[Optional Modules]]
+[[Optional Modules]] - More things you can play with
 
-[[Rotating Gears Macros]]
+[[Rotating Gears Macros]] - 'As is' macros to help make those Gears of Hate really grind
 
 # Credits, Thanks and Acknowledgments
 
