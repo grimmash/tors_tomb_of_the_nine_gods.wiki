@@ -1,4 +1,4 @@
-One working example of the rotating gears macro:
+One working example of the rotating gears macro using the Sequencer Module:
 ```
 let token1 = canvas.tokens.placeables.find(t => t.data.name === "TorGear1"); 
 let token2 = canvas.tokens.placeables.find(t => t.data.name === "TorGear2"); 
