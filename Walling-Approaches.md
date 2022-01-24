@@ -39,11 +39,11 @@ The stone blocks in the Maze of Death are up when the players arrive.
 
 The curtains need to be interacted with before they can be moved passed (I’m just increasing the tension of this interaction) and not allowing movement right through them as default. Also note I left I tiny gap between them so they can “shift” position their token to sneak a peak.
 
-![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggl_2.png)
+![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggle_2.png)
 
 Revolving room trap is a complicated wall situation, but essentially if the players come through the overhanging passage, the wall that the tomb guardian can see through needs to be “invisible” (as seen by the turquoise colour and icons).
 
-![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggl_3.png)
+![](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_toggle_3.png)
 
 Once the players drop down, then that wall needs to be toggled to a solid state with one way line of sight, and the overhanging corridors walls need to be toggled to passable and invisible. The overhang tile can also be made invisible. 
 
