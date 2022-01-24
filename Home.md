@@ -25,7 +25,7 @@ The reason for this choice is to try and make the maps as readily valuable and a
 
 # Credits, Thanks and Acknowledgments
 
-##Tor
+## Tor
 For making these maps and art assets, and some of the macros.  And for letting us use them.
 
 ## MasterHawk
