@@ -12,4 +12,4 @@ All the content of this module is held in `Compendiums`.  Currently there are fo
 * Tor TotNG Actors - Empty, placeholder for future content
 * Tor TotNG Macros - Empty, placeholder for future content
 
-To use the scenes or journals, simple drag them from the `Compendium` to the `Scenes` or `Journals` in game. 
+To use the scenes or journals, simply drag them from the `Compendium` to the `Scenes` or `Journals` in game. 
