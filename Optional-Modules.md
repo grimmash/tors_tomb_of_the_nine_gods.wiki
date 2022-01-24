@@ -1,16 +1,25 @@
 **THIS IS A WORK IN PROGRESS**
-## visual:
-Token Magic FX : subtle animations on drawing objects
+## Visual:
+[Token Magic FX](https://github.com/Feu-Secret/Tokenmagic) : subtle animations on drawing objects
 
-## behind the screen:
-wonderwalls : visual indicator on wall type
-monk's active tile triggers : scripted events (traps, teleportation, movement, pausing)
+## Walls and Triggers:
 
-## gears:
-vehicles and mechanisms : rotate tiles and walls
-multilevel tokens : dependency for V&M (i think this is the case)
+[Wonderwalls](https://github.com/kandashi/wonderwalls) : visual indicator on wall type
 
-## optional (i think):
-wallheight
-better roofs
-less fog
+[Monk's Active Tile Triggers](https://github.com/ironmonk88/monks-active-tiles/) : scripted events (traps, teleportation, movement, pausing)
+
+## Gears of HAte / Macros
+
+[Vehicles and Mechanisms](https://github.com/grandseiken/foundryvtt-vehicles-and-mechanisms) : rotate tiles and walls
+
+[Multilevel Tokens](https://github.com/grandseiken/foundryvtt-multilevel-tokens) : dependency for V&M (i think this is the case)
+
+[Sequencer](https://github.com/fantasycalendar/FoundryVTT-Sequencer): Helps automate some macros
+
+## Other:
+
+[Wall Height](https://github.com/erithtotl/FVTT-Wall-Height)
+
+[Better Roofs](https://github.com/theripper93/Better-Roofs/)
+
+[Less Fog](https://github.com/trdischat/lessfog)
