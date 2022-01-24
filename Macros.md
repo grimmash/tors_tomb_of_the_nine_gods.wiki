@@ -1,0 +1,1 @@
+Currently included are a handful of visual effects macros to be used on drawings to provide effects via other mods like TokenMagic etc.  These are provided as is, and are largely up to the user to investigate and implement.  These macros can be found in the `Tor TONG Macros` compendium.
