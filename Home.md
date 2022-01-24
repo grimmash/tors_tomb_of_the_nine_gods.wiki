@@ -11,7 +11,7 @@ Welcome to the tors_tomb_of_the_nine_gods wiki!
 
 [[Macros]]
 
-[[Mod Notes]]
+[[Optional Modules]]
 
 [[Rotating Gears Macros]]
 
