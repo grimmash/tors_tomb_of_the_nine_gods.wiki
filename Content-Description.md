@@ -3,19 +3,20 @@ This repo contains a Compendium that has custom maps and tiles for use in Foundr
 
 Included:
 - Maps
- - Tor's versions with "loose" walls and lots of landscape walls and such to control sight lines
- - Grimmash's maps with tighter walls and less line of sight manipulation 
-- Walls
-- Tile and variants for use in Foundry
+    - Tor's versions with "loose" walls and lots of landscape walls and such to control sight lines
+    - Grimmash's maps with tighter walls and less line of sight manipulation 
+- Walls implemented within Foundry
+- Lighting implemented within Foundry
+- Tiles and variants for use in Foundry
 
 NOT included:
 - Monsters
 - Any text from the campaign book
 
 # Notes
-You will need to populate monsters, any mod triggers, etc.
+You will need to populate monsters, any mod triggers, etc.  That content strays too close to the WotC IP for us to safely include at this time.  Sorry!
 
-Please review the walls.  The walling work was done by one GM for their specific game.  Many rooms use Foundry's landscape walls heavily.  You may want these, or you may want to remove them.  It is recommended to move a token with sight around so you can see how the maps were set up, and make any needed change.
+Please review the walls.  The walling work was done by two GMs for their specific games and style.  Many rooms use Foundry's landscape walls heavily.  You may want these, or you may want to remove them.  It is recommended to move a token with sight around so you can see how the maps were set up, and make any needed change.
 
 # Tile and Map Assets
 Art assets in this module are stored in four folders:
