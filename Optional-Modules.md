@@ -1,4 +1,7 @@
 **THIS IS A WORK IN PROGRESS**
+
+This list of mods is provided as is based on Tor's input on what he thinks he used for his initial maps.  These are not required for THIS module to work, but may be required for the macros in the macro compendium.
+
 ## Visual:
 [Token Magic FX](https://github.com/Feu-Secret/Tokenmagic) : subtle animations on drawing objects
 
