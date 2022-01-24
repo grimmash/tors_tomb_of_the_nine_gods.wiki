@@ -1,5 +1,8 @@
 Welcome to the tors_tomb_of_the_nine_gods wiki!
 
+Please be aware:  The main purpose of this module is to make the maps and tile assets playable with a simple drag and drop from the `Compendium` to your `Scenes`.  While many macros and other modules are provided as optional content in this module, those macros and modules are provided 'as is'.  This means ii is largely an exercise for the end user to get those mods, make them work/play nice/stay up to date etc.  We provide some guidance on the other modules you could use, but we are not going to troubleshoot specific third party mod issues, as that is not something we have time to do and not something that is fair to other mod authors either!
+
+The reason for this choice is to try and make the maps as readily valuable and as robust as possible.  **Because these maps are awesome!** 
 
 [[Installation]]
 
