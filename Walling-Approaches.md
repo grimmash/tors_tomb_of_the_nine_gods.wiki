@@ -55,3 +55,11 @@ Some terrain walls are just to help visualise the topology of the room. In the C
 Terrain walls require two walls to block line of sight. So those on the south side of the lower steps wouldn’t have line of sight to the northern lower steps behind the sarcophagus. 
 
 Again personal preference. 
+
+# Grimmash's Approach
+
+My piece is much shorter :).
+
+My approach is a bit more "simulationist".  My walls tend to follow the exact 5 foot grid spaces.  I use windows in a lot of places to give the illusion of depth while keeping the tokens restricted.  My walling also tends to be very exact, with no dangling segments and often more segments that Tor's style.  I also tend to eschew landscape walls as I have not enjoyed using them.  I have no problem manually adjusting walls and doors on the fly while running the game, so most of my maps are just doors and walls.  I will often just wall off things to hide them then delete the wall when the players get there, for example.
+
+The only exception to my tighter approach is, ironically, in the crawl ways and secret passages.  In these I often give extra space to accommodate player movement of tokens.
