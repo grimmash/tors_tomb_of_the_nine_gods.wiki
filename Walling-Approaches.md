@@ -8,7 +8,7 @@ Where and how to place walls is a personal preference and every DM does things a
 ### Tightness
 My foundry walls are all offset a little from the map’s walls. This is to see more of the art as there are often areas where foliage, gas, statues, et al. extend from the map’s rooms or passages over the black of the wall. It is also to show the players just a bit more, because by pulling the walls in a bit, the corner that a player sees passed is just a little more forgiving.
 
-image here
+![Wall tightness](https://github.com/grimmash/miscellaneous_images/blob/main/assets/images/tor_wall_philosophy/tor_tightnes.png)
 
 ### Complexity
 I try to not make too many unnecessary wall points, looking for ways to keep complexity down. I don’t mind if the players get to see more “black”, as it’s tacitly understood that it is not a playable space. Moa’s tomb is a good example of that where I haven’t followed the outline of the spider caves, instead treating the warrens in sections you can move through but cannot see passed.
