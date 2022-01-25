@@ -6,7 +6,7 @@ Many of the crawlways and secret tunnels in this module are blocked by 2x1 (10" 
 ## Stone Block Doors
 For each room that has a stone block that raises or lowers. there is a tile in place.  You may want to review the status of these tiles as you prep your session to ensure the tiles are in the status you want.
 ## Monster/Statue Tiles
-There are many areas in the tomb where statues come to life and attack.  We have tried to make tile are that can also be used as monster tokens, so you can seamlessly intergrate these events into the game.
+There are many areas in the tomb where statues come to life and attack.  We have tried to make tiles that can also be used as monster tokens, so you can seamlessly integrate these events into the game.
 
 # Floor 1
 ## Entrances
