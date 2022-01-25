@@ -1,4 +1,17 @@
-A really slick macro with a dialog box and configurable sounds and animation styles:
+# Dependencies
+The macros below, so far, all require a few mods to work:
+
+[Vehicles and Mechanisms](https://github.com/grandseiken/foundryvtt-vehicles-and-mechanisms): rotate tiles and walls
+
+[Multilevel Tokens](https://github.com/grandseiken/foundryvtt-multilevel-tokens): dependency for V&M (i think this is the case)
+
+[Sequencer](https://github.com/fantasycalendar/FoundryVTT-Sequencer): Helps automate some macros
+
+Further documentation that will help you understand these macros is on a [blog post I wrote](https://grimmash.github.io/ttrpg/foundryvtt/2021/11/05/rotating-gears-of-hate-redux.html).
+
+# Dialog Based Macro
+A really slick macro with a dialog box and configurable sounds and animation styles.  Mostly Masterhawk fixing my Sequencer Macro and then I added some configs for fun.  This is included in the module now, in the `Tor TotNG Macros` compendium.  You may need to gifure out the drawing identities (e.g. mMa1oXBgiu4NZtcq).  One way to do this is to use the [Perfect Vision](https://github.com/dev7355608/perfect-vision) module and look at a `drawings` info in the `Lighting` tab.
+
 ```
 //Sound File
 // Replace with the path from within your Foundry Data directctory
@@ -329,6 +342,7 @@ let d = new Dialog({
 d.render(true)
 ```
 
+# Simple Sequencer Macro
 One working example of the rotating gears macro using the Sequencer Module:
 ```
 let token1 = canvas.tokens.placeables.find(t => t.data.name === "TorGear1"); 
@@ -349,6 +363,7 @@ new Sequence()
     .play();
 ```
 
+# Tile Target Sequencer Macro
 Another version that targets tiles directly, you'll need to figure out your tile names:
 ```
 let token1 = canvas.drawings.get("mMa1oXBgiu4NZtcq")
