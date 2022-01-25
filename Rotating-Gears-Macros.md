@@ -12,6 +12,8 @@ Further documentation that will help you understand these macros is on a [blog p
 # Dialog Based Macro
 A really slick macro with a dialog box and configurable sounds and animation styles.  Mostly Masterhawk fixing my Sequencer Macro and then I added some configs for fun.  This is included in the module now, in the `Tor TotNG Macros` compendium.  You may need to figure out the drawing identities (e.g. mMa1oXBgiu4NZtcq).  One way to do this is to use the [Perfect Vision](https://github.com/dev7355608/perfect-vision) module and look at a `drawings` info in the `Lighting` tab.
 
+REQUIRES A SOUND FILE at this time.  Planning on splitting out two versions or handling a missing sound file in future.
+
 ```
 //Sound File
 // Replace with the path from within your Foundry Data directory
