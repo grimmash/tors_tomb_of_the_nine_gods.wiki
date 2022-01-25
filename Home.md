@@ -32,7 +32,7 @@ For making these maps and art assets, and some of the macros.  And for letting u
 For lots of feedback and help on various fiddly bits, including the gears macros.
 
 ## My Players
-Sebastian, Laioken, Teddy, Qhelec, Armorine, Theresa, Wilros, Gale, Shijin, and Orgoth.  You all may not know it, but you helped test this the maps Tor made, and made them much better for everyone else who might use them in the future.  That, and you all playing each week, made this module possible.
+Sebastian, Laioken, Teddy, Qhelec, Armorine, Theresa, Wilros, Gale, Shijin, and Orgoth.  You all may not know it, but you helped test  the maps Tor made, and made them much better for everyone else who might use them in the future.  That, and you all playing each week, made this module possible.
 
 ## Others Who Helped
 
