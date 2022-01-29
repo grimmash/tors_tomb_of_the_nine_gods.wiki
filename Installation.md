@@ -1,11 +1,17 @@
-# Manual Install
+# Installation Instructions
 
-1. Navigate to the `Add-on Modules` tab in Foundry
+1. Navigate to `Add-on Modules` in Foundry
 2. At the bottom of the window, use the `Install Module` option
-3. In the popup in the `Manifest URL` field enter: https://raw.githubusercontent.com/grimmash/tors_tomb_of_the_nine_gods/main/module.json
-4. Click 'Install'
-5. Open a game world
-6. Populate the map with monsters, notes, etc as you see fit
+    1. For a Foundry Listing installation:
+       1. Search for Tor's Tomb of the Nine Gods
+       2. Click `Install`
+    2. For a manual installation:
+       1. In the `Manifest URL` field enter: https://raw.githubusercontent.com/grimmash/tors_tomb_of_the_nine_gods/main/module.json
+       2. Click 'Install'
+3. Open a game world
+4. Activate the Module
+5. Import scenes/macros/journals/etc from the `Tor TotNG` compendiums
+5. Populate the map with monsters, notes, etc as you see fit
 
 # Using Content After Installation
 All the content of this module is held in `Compendiums`.  Currently there are four:
