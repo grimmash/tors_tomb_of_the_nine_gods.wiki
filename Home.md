@@ -12,6 +12,8 @@ Please be aware:  The main purpose of this module is to make the maps and tile a
 
 [[Walling Approaches]] - Deep thoughts about designing walls on VTT maps
 
+[[Third Party Importer]] - Using Mr. Primates DDB Importer
+
 # Bonus Content
 Provided, but not really supported at this time!  While many macros and other modules are provided as optional content in this module, those macros and modules are provided 'as is'.  This means it is largely an exercise for the end user to get those mods, make them work/play nice/stay up to date etc.  We provide some guidance on the other modules you could use, but we are not going to troubleshoot specific third party mod issues, as that is not something we have time to do and not something that is fair to other mod authors either!
 
