@@ -21,6 +21,8 @@ The reason for this choice is to try and make the maps as readily available and 
 
 [[Macros]] - Mostly VFX stuff
 
+[[Active Tiles Tips and Tricks]]
+
 [[Optional Modules]] - More things you can play with
 
 [[Rotating Gears Macros]] - 'As is' macros to help make those Gears of Hate really grind
