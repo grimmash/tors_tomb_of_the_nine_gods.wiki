@@ -12,7 +12,7 @@ So, in this area I put some small lights (5 ft dim, 2.5 ft bright) in front of e
 <details>
 <summary>6. Crystal Window</summary>
 <br>
-So, in this area I used the "6" tile as the GM clickable active tile. Upon being clicked it (1st) toggles the visibility of the "broken glass" tile, then (2nd) uses the Change Wall/Door to toggle the "State" and set "Type" to Secret. This way clicking the "6" tile will break/unbreak the glass and "open/close" the secret door.
+So, in this area I used the "6" tile as the GM clickable active tile. Upon being clicked it (1st) toggles the visibility of the "broken glass" tile, then (2nd) uses the Change Wall/Door to toggle the "State" and set "Type" to Secret. This way clicking the "6" tile will break/unbreak the glass and "open/close" the secret door. You can use this simple setup for MANY of the "stone block crushing" traps throughout the dungeon.
 </details>
 
 ## Level 2: Dungeon of Deception
