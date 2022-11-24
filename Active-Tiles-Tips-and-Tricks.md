@@ -50,6 +50,12 @@ So, in this area I used the "6" tile as the GM clickable active tile. Upon being
 </details>
 
 <details>
+<summary>11. Gas Pocket (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
 <summary>13. Stone Skull (INCOMPLETE)</summary>
 <br>
 Placeholder
