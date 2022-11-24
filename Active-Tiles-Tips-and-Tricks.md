@@ -49,6 +49,24 @@ I have this setup so when I click the "5C" tile, it just toggles the show/hide f
 So, in this area I used the "6" tile as the GM clickable active tile. Upon being clicked it (1st) toggles the visibility of the "broken glass" tile, then (2nd) uses the Change Wall/Door to toggle the "State" and set "Type" to Secret. This way clicking the "6" tile will break/unbreak the glass and "open/close" the secret door. You can use this simple setup for MANY of the "stone block crushing" traps throughout the dungeon.
 </details>
 
+<details>
+<summary>13. Stone Skull (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>15. Wind Tunnel (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>16. Wongo's Tomb (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
 ## Level 2: Dungeon of Deception
 
 ## Level 3: Vault of Reflection
