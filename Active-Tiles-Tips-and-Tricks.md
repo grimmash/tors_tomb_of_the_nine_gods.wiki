@@ -198,59 +198,106 @@ If you actually chose to put this much effort into this room, you have my respec
 ## Level 4: Chambers of Horror
 
 <details>
-<summary>45. Gargoyle Guardians (INCOMPLETE)</summary>
+<summary>45. Gargoyle Guardians</summary>
 <br>
-Placeholder
+Here I have it setup so that manually activating a Gargoyle tile will place a Giant Four-Armed Gargoyle token at it's location. The "45" tile, when double clicked by the GM, will trigger all of the Gargoyle tiles. This way I can cover the scenario of only a few statues being activated or all at once.
 </details>
 
 <details>
-<summary>47. Elemental Cells (INCOMPLETE)</summary>
+<summary>47A. Fire Cell</summary>
 <br>
-Placeholder
+I have two active tiles here.
+The first tile toggles the visibility of the lava tile along with a light to represent the lava.
+
+![47A 1](https://cdn.discordapp.com/attachments/937808474073612349/1045724019753758750/image.png)
+
+![47A 2](https://cdn.discordapp.com/attachments/937808474073612349/1045724095649677352/image.png)
+
+The second tile simply toggles the candle light.
+
+![47A 3](https://cdn.discordapp.com/attachments/937808474073612349/1045724206404481076/image.png)
 </details>
 
 <details>
-<summary>49. Maze of Death (INCOMPLETE)</summary>
+<summary>47B. Water Cell</summary>
 <br>
-Placeholder
+Here I do something very sneaky. I basically make a tile (jDiSAUTMpQRUrxaM in the images below) disappear by hiding it's visibility and setting it's height to 1. I didn't want to move the water tile too far away, so it actually stays in place, but has its height set to 1 so I can clearly see the room when not using it.
+
+![47B 1](https://cdn.discordapp.com/attachments/937808474073612349/1045726024366833724/image.png)
+
+![47B 2](https://cdn.discordapp.com/attachments/937808474073612349/1045726488063918160/image.png)
+
+The other tiles cycle the water image and turn off the candle light.
 </details>
 
 <details>
-<summary>52. Throne Room (INCOMPLETE)</summary>
+<summary>47D. Earth Cell</summary>
 <br>
-Placeholder
+Here I use an active tile to toggle the visibility of the trap. That's all.
 </details>
 
 <details>
-<summary>54. Rolling Doom (INCOMPLETE)</summary>
+<summary>49A. Stone Slabs</summary>
 <br>
-Placeholder
+Similar to other stone blocks, I just use the 49a tiles to toggle the Stone Slabs.
 </details>
 
 <details>
-<summary>55. Unkh's Tomb (INCOMPLETE)</summary>
+<summary>52. Throne Room</summary>
 <br>
-Placeholder
+For this I simply have a tile that, when clicked by the GM, manually activates the "floor" tile, causing it to change to the next image.
+</details>
+
+<details>
+<summary>54. Rolling Doom</summary>
+<br>
+For 54A, I have an active tile to toggle the visibility of the chest, activating when a GM clicks it.
+
+![54A](https://cdn.discordapp.com/attachments/937808474073612349/1045727671470010388/image.png)
+
+For 54B, I have an active tile that hides the granite ball and moves it to it's starting position.
+
+![54B](https://cdn.discordapp.com/attachments/937808474073612349/1045728008130019349/image.png)
+
+For 54C, I have two tiles. The acid pit tile triggers when a player enters, pausing the game, showing the tile, and setting elevation of tokens within to -10. The "54C" tile hides the tile.
+
+![54C](https://cdn.discordapp.com/attachments/937808474073612349/1045728694792093747/image.png)
+
+Finally, I have this tile, which triggers on a double click from the GM, causing the granite ball to appear, move towards the acid pit, triggering the crushed chest and acid pit while moving.
+
+![54](https://cdn.discordapp.com/attachments/937808474073612349/1045729218216067132/image.png)
+</details>
+
+<details>
+<summary>55. Unkh's Tomb</summary>
+<br>
+This active tile is really long, but all it essentially does is teleport the triggering token (who touched the carving) into the maze, then opens each of the secret doors, creating a minotaur skeleton in the room after the door opens. It can also be used to reset the secret doors, closing them all.
+
+![55](https://cdn.discordapp.com/attachments/937808474073612349/1045729868404498534/image.png)
 </details>
 
 ## Level 5: Gears of Hate
 
 <details>
-<summary>58. Cog of Rot (INCOMPLETE)</summary>
+<summary>58. Cog of Rot</summary>
 <br>
-Placeholder
+Way off screen, I have an active tile that moves the "gas overlay tile" into this area and another that moves it back.
+
+![Area 58](https://cdn.discordapp.com/attachments/937808474073612349/1045721390935982133/image.png)
 </details>
 
 <details>
-<summary>60. Cog of Blood (INCOMPLETE)</summary>
+<summary>60. Cog of Blood</summary>
 <br>
-Placeholder
+Here I use active tiles to cycle between the different images for the red crystals above the portcullis and to open/close the doors.
 </details>
 
 <details>
-<summary>61. Control Room (INCOMPLETE)</summary>
+<summary>61. Control Room</summary>
 <br>
-Placeholder
+There's actually a lot I have going on here, but it's really straightforward. I have an active tile to add slime, an active tile to remove slime, an active tile to open the iron wall, an active tile to close the iron wall, an active tile to open the crawlway (moves the new tile into the right location), and an active tile to hide the crawlway.
+
+![Area 61](https://cdn.discordapp.com/attachments/937808474073612349/1045722632231866458/image.png)
 </details>
 
 <details>
