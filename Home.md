@@ -21,7 +21,7 @@ The reason for this choice is to try and make the maps as readily available and 
 
 [[Macros]] - Mostly VFX stuff
 
-[[Active Tiles Tips and Tricks]]
+[[Active Tiles Tips and Tricks]] - Ways you can use Active Tiles to simplify some of the dungeon
 
 [[Optional Modules]] - More things you can play with
 
