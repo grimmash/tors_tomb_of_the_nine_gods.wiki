@@ -84,7 +84,7 @@ In area 16, I put invisible tiles on each of the chests that would teleport any 
 <details>
 <summary>20. False Tomb</summary>
 <br>
-Okay, I did a lot more to this location than is probably needed. I have multiple active tiles hidden where players can't see.
+Okay, I did a lot more to this location than is probably needed. I have multiple active tiles hidden where players can't see. Sorry it's so dark in the images, I actually make my dungeons dark.
 
 * Tile A: This one controls the ceiling block, toggling the show/hide of that tile and the secret door.
 
@@ -197,6 +197,72 @@ If you actually chose to put this much effort into this room, you have my respec
 
 ## Level 4: Chambers of Horror
 
+<details>
+<summary>45. Gargoyle Guardians (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>47. Elemental Cells (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>49. Maze of Death (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>52. Throne Room (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>54. Rolling Doom (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>55. Unkh's Tomb (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
 ## Level 5: Gears of Hate
 
+<details>
+<summary>58. Cog of Rot (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>60. Cog of Blood (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>61. Control Room (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
+<details>
+<summary>67. Hall of the Golden Mastodon (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
+
 ## Level 6: Cradle of the Death God
+
+<details>
+<summary>77. Death God's Nursery (INCOMPLETE)</summary>
+<br>
+Placeholder
+</details>
