@@ -75,6 +75,21 @@ In area 16, I put invisible tiles on each of the chests that would teleport any 
 
 ## Level 2: Dungeon of Deception
 
+<details>
+<summary>20. False Tomb</summary>
+<br>
+Okay, I did a lot more to this location than is probably needed. I have multiple active tiles hidden where players can't see.
+Tile A: This one controls the ceiling block, toggling the show/hide of that tile and the secret door.
+Tile B: This tile opens/closes the coffin by showing/hiding a different tile.
+Tile C: This tile shows/hides the "sunlight".
+Tile D: This tile shows/hides the coffin itself.
+Tile E: This tile moves the "falsetomb_trap_wine_01_10x7.jpg" tile (Tile F) into the room and shows it.
+Tile F: This tile, when manually activated by the GM, cycles through the different rounds of wine filling the room.
+Tile G: This tile moves the current image on Tile F to the next image.
+Tile H: This tile moves Tile F where the players can't see it and sets it back to it's initial image.
+
+</details>
+
 ## Level 3: Vault of Reflection
 
 ## Level 4: Chambers of Horror
