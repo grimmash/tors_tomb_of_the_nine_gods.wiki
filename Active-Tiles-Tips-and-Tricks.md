@@ -18,6 +18,8 @@ Once again, I like to use the numbered tiles as "click toggles" for the GM to ac
 2. It toggles the show/hide for the tile representing the false door, effectively closing the door.
 3. It toggles the show/hide for the tile representing the gas (smokeLite.webm), starting the trap.
 4. It starts the animation on the tile, showing it for everyone.
+
+![Area 3](https://cdn.discordapp.com/attachments/937808474073612349/1045711427257774111/image.png)
 </details>
 
 <details>
@@ -29,6 +31,8 @@ Once again, I use the numbered tile as a clickable trigger. All this one does is
 2. It starts the animation on the lightning tile.
 3. It "waits for 4 seconds".
 4. It hides the lightning tile.
+
+![Area 4a](https://cdn.discordapp.com/attachments/937808474073612349/1045711931933208597/image.png)
 </details>
 
 <details>
@@ -47,6 +51,8 @@ I have this setup so when I click the "5C" tile, it just toggles the show/hide f
 <summary>6. Crystal Window</summary>
 <br>
 So, in this area I used the "6" tile as the GM clickable active tile. Upon being clicked it (1st) toggles the visibility of the "broken glass" tile, then (2nd) uses the Change Wall/Door to toggle the "State" and set "Type" to Secret. This way clicking the "6" tile will break/unbreak the glass and "open/close" the secret door. You can use this simple setup for MANY of the "stone block crushing" traps throughout the dungeon.
+
+![Area 6](https://cdn.discordapp.com/attachments/937808474073612349/1045712217846333500/image.png)
 </details>
 
 <details>
@@ -81,13 +87,36 @@ In area 16, I put invisible tiles on each of the chests that would teleport any 
 Okay, I did a lot more to this location than is probably needed. I have multiple active tiles hidden where players can't see.
 
 * Tile A: This one controls the ceiling block, toggling the show/hide of that tile and the secret door.
+
+![Area 20 Tile A](https://cdn.discordapp.com/attachments/937808474073612349/1045713003737272411/image.png)
+
 * Tile B: This tile opens/closes the coffin by showing/hiding a different tile.
+
+![Area 20 Tile B](https://cdn.discordapp.com/attachments/937808474073612349/1045713118719909939/image.png)
+
 * Tile C: This tile shows/hides the "sunlight".
+
+![Area 20 Tile C](https://cdn.discordapp.com/attachments/937808474073612349/1045713230288392232/image.png)
+
 * Tile D: This tile shows/hides the coffin itself.
+
+![Area 20 Tile D](https://cdn.discordapp.com/attachments/937808474073612349/1045713350425845851/image.png)
+
 * Tile E: This tile moves the "falsetomb_trap_wine_01_10x7.jpg" tile (Tile F) into the room and shows it.
+
+![Area 20 Tile E](https://cdn.discordapp.com/attachments/937808474073612349/1045713476649226350/image.png)
+
 * Tile F: This tile, when manually activated by the GM, cycles through the different rounds of wine filling the room.
-* Tile G: This tile moves the current image on Tile F to the next image.
+
+![Area 20 Tile F](https://cdn.discordapp.com/attachments/937808474073612349/1045713566021451836/image.png)
+
+* Tile G: This tile activates Tile F, moving to the next image to the next image.
+
+![Area 20 Tile G](https://cdn.discordapp.com/attachments/937808474073612349/1045713781059223602/image.png)
+
 * Tile H: This tile moves Tile F where the players can't see it and sets it back to it's initial image.
+
+![Area 20 Tile H](https://cdn.discordapp.com/attachments/937808474073612349/1045714998346919976/image.png)
 
 </details>
 
@@ -100,6 +129,24 @@ I have two active tiles here for the GM to click. One will open/close the door t
 ## Level 3: Vault of Reflection
 
 <details>
+<summary>35A. Stone Block</summary>
+<br>
+Similar to the stone block in the False Tomb, just make a toggle to raise/lower the stone block by toggling its visibility and toggling the open/close state of secret doors.
+
+</details>
+
+<details>
+<summary>38. Revolving Room Trap</summary>
+<br>
+This really depends on how you set up your walls so instead I'm just going to give some tips to help with making this an active tile.
+
+* You can toggle the state of secret walls/doors to create a sense of "dropping down" by having them open.
+* You can toggle show/hide the 38B tile after players drop in.
+* You can toggle a small ambient light that's shining up into area 38B.
+
+</details>
+
+<details>
 <summary>39. Golem Pit</summary>
 <br>
 For this area, I got a little fancy with how I set stuff up, even though it's not needed. I have it where double clicking a rotating statue does the following:
@@ -109,6 +156,8 @@ For this area, I got a little fancy with how I set stuff up, even though it's no
 3. The tile is altered, setting "rotation" to "60"
 4. There is a landing for "no" that stops when reached in code
 5. The tile is altered, setting "rotation" to "0"
+
+![Area 39](https://cdn.discordapp.com/attachments/937808474073612349/1045715331647275058/image.png)
 
 This gives you a popup dialog for you to have a statue rotate, then run it again to "spring back". Now, you could have it so it automatically returns back to 0 rotation after a set amount of time, but I wanted to account for the possibility of characters "not letting it rotate back".
 </details>
@@ -127,11 +176,11 @@ I went overboard for this location and I would not recommend that anyone do the 
 
 I have the walls setup like the image below
 
-![](https://cdn.discordapp.com/attachments/937808474073612349/1045709508367892540/Screenshot_2022-11-25_093440.png)
+![Area 43 Part 1](https://cdn.discordapp.com/attachments/937808474073612349/1045709508367892540/Screenshot_2022-11-25_093440.png)
 
 I then have 6 clickable active tiles where the players can't see that each do the following (with the alter values changing depending on the curtain):
 
-![](https://cdn.discordapp.com/attachments/937808474073612349/1045709867912003594/Screenshot_2022-11-25_093726.png)
+![Area 43 Part 2](https://cdn.discordapp.com/attachments/937808474073612349/1045709867912003594/Screenshot_2022-11-25_093726.png)
 
 This results in "opening curtain by sliding it aside". The "open" position for each of the curtains is as follows.
 
