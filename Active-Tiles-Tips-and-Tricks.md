@@ -91,6 +91,12 @@ Okay, I did a lot more to this location than is probably needed. I have multiple
 
 </details>
 
+<details>
+<summary>21. Zombie Door</summary>
+<br>
+I have two active tiles here for the GM to click. One will open/close the door toggle the visibility of the tile, the other will change the tile image to indicate if zombies are at the door or not.
+</details>
+
 ## Level 3: Vault of Reflection
 
 ## Level 4: Chambers of Horror
