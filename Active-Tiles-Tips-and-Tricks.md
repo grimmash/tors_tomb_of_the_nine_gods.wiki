@@ -113,6 +113,39 @@ For this area, I got a little fancy with how I set stuff up, even though it's no
 This gives you a popup dialog for you to have a statue rotate, then run it again to "spring back". Now, you could have it so it automatically returns back to 0 rotation after a set amount of time, but I wanted to account for the possibility of characters "not letting it rotate back".
 </details>
 
+<details>
+<summary>43. Veils of Fear</summary>
+<br>
+I went overboard for this location and I would not recommend that anyone do the same unless you really want to. Each of the curtain tiles starts in a "closed" position. To be specific:
+
+* "curtain_row3_b.png" is located at X: 1602 Y: 2466
+* "curtain_row2_b.png" is located at X: 1701 Y: 2467
+* "curtain_row1_b.png" is located at X: 1800 Y: 2471
+* "curtain_row3_a.png" is located at X: 1600 Y: 2700
+* "curtain_row2_a.png" is located at X: 1700 Y: 2700
+* "curtain_row1_a.png" is located at X: 1800 Y: 2700
+
+I have the walls setup like the image below
+
+![](https://cdn.discordapp.com/attachments/937808474073612349/1045709508367892540/Screenshot_2022-11-25_093440.png)
+
+I then have 6 clickable active tiles where the players can't see that each do the following (with the alter values changing depending on the curtain):
+
+![](https://cdn.discordapp.com/attachments/937808474073612349/1045709867912003594/Screenshot_2022-11-25_093726.png)
+
+This results in "opening curtain by sliding it aside". The "open" position for each of the curtains is as follows.
+
+* OPEN "curtain_row3_b.png" is located at X: 1602 Y: 2366
+* OPEN "curtain_row2_b.png" is located at X: 1702 Y: 2367
+* OPEN "curtain_row1_b.png" is located at X: 1800 Y: 2371 (this one is in the image above for reference)
+* OPEN "curtain_row3_a.png" is located at X: 1600 Y: 2800
+* OPEN "curtain_row2_a.png" is located at X: 1700 Y: 2800
+* OPEN "curtain_row1_a.png" is located at X: 1800 Y: 2800
+
+If you actually chose to put this much effort into this room, you have my respect for making 6 active tiles so you can literally do nothing more than move curtains aside.
+
+</details>
+
 ## Level 4: Chambers of Horror
 
 ## Level 5: Gears of Hate
