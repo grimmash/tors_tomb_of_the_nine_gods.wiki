@@ -50,27 +50,27 @@ So, in this area I used the "6" tile as the GM clickable active tile. Upon being
 </details>
 
 <details>
-<summary>11. Gas Pocket (INCOMPLETE)</summary>
+<summary>11. Gas Pocket</summary>
 <br>
-Placeholder
+So, first off we have an active tile behind the door (fire_explosion_CIRCLE_02.webm) that triggers on a manual activation from any token. The actions this tile takes is simple, it plays its animation for everyone to see. We then make it so the secret door will trigger this tile when the door is opened. That's all there is to it.
 </details>
 
 <details>
-<summary>13. Stone Skull (INCOMPLETE)</summary>
+<summary>13. Stone Skull</summary>
 <br>
-Placeholder
+So, for this one I put some small tiles hidden where players can't see that would show/hide a small flame animation in each of the eyes and toggle the activation of a light source in the same location. This way clicking one tile turns on/off one eye (while also showing/hiding the flame) and another tile does the same to the second eye.
 </details>
 
 <details>
-<summary>15. Wind Tunnel (INCOMPLETE)</summary>
+<summary>15. Wind Tunnel</summary>
 <br>
-Placeholder
+For this one, I had multiple tiles toggling elements of the area. One tile would toggle the spinning fan, one would show and play the "wind animations", and another tile would reset it to the initial state.
 </details>
 
 <details>
-<summary>16. Wongo's Tomb (INCOMPLETE)</summary>
+<summary>16. Wongo's Tomb</summary>
 <br>
-Placeholder
+In area 16, I put invisible tiles on each of the chests that would teleport any token within the area to the "locked inside the chests" area when manually activated. That's all and you don't even really need to do that unless you want to.
 </details>
 
 ## Level 2: Dungeon of Deception
