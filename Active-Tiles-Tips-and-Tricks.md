@@ -1,5 +1,5 @@
 # Overview
-There's a lot of rooms in the Tomb and it is a lot of work to remember how they all work. It's even more work to make sure that it "displays correctly" to the players. Monk's Active Tiles is a fantastic module to help automate and simplify a lot of the work and add some "visual flamboyance". In the content below, I'll explain some ways you might use Active Tiles with this module.
+There's a lot of rooms in the Tomb and it is a lot of work to remember how they all work. It's even more work to make sure that it "displays correctly" to the players. Monk's Active Tiles is a fantastic module to help automate and simplify a lot of the work and add some "visual flamboyance". In the content below, I'll explain some ways you might use Active Tiles with this module. It takes some time to setup, but it will make your life easier when you run complex locations. - MasterHawk
 
 ## Level 1: The Rotten Halls
 
