@@ -301,15 +301,29 @@ There's actually a lot I have going on here, but it's really straightforward. I 
 </details>
 
 <details>
-<summary>67. Hall of the Golden Mastodon (INCOMPLETE)</summary>
+<summary>67. Hall of the Golden Mastodon</summary>
 <br>
-Placeholder
+I used some extra assets to add a "fire animation" to the room, but you can easily rotate the mastodon with an active tile by adding the following setup to the mastodon tile and having it trigger by manual activation.
+
+![Area 67 1](https://cdn.discordapp.com/attachments/937808474073612349/1045730950845300807/image.png)
+
+I additionally added tiles to help with summoning the devils. What they do is place the devils (hidden) inside the activating tile, then add tokens within that tile to combat.
+
+![Area 67 2](https://cdn.discordapp.com/attachments/937808474073612349/1045731349392261140/image.png)
+
+I did this for each of the rounds just to make it run a little bit smoother.
 </details>
 
 ## Level 6: Cradle of the Death God
 
 <details>
-<summary>77. Death God's Nursery (INCOMPLETE)</summary>
+<summary>77. Death God's Nursery</summary>
 <br>
-Placeholder
+I added active tiles to toggle the visibility of each of the struts, tentacles, and the soulmonger itself. I also included a tile (in the image below) that I can use to make them all disappear at once and "crash the soulmonger into the lava". The remaining part of the tile (the reset option) just shows each of the tiles and moves the "lava crashed soulmonger" tile back where the PCs can't see it.
+
+![Area 77 1](https://cdn.discordapp.com/attachments/937808474073612349/1045732217143447614/image.png)
+
+I also made myself an "Acererak's Revenge" active tile that asks me if the Atropal is dead. If it is dead, then the misty gate light turns on, Acererak is placed in the skull tile, Acererak is added to combat, Acererak is moved so the players can see him, and a very special image of his entrance is shown to the PCs before the experience a climatic showdown.
+
+![Area 77 2](https://cdn.discordapp.com/attachments/937808474073612349/1045733220622270484/image.png)
 </details>
