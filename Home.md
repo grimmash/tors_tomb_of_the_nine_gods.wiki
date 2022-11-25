@@ -33,7 +33,7 @@ The reason for this choice is to try and make the maps as readily available and 
 For making these maps and art assets, and some of the macros.  And for letting us use them.
 
 ## MasterHawk 
-For lots of feedback and help on various fiddly bits, including the gears macros.
+For lots of feedback and help on various fiddly bits, including the gears macros and the active tiles wiki page.
 
 ## My Players
 Sebastian, Laioken, Teddy, Qhelec, Armorine, Theresa, Wilros, Gale, Shijin, and Orgoth.  You all may not know it, but you helped test  the maps Tor made, and made them much better for everyone else who might use them in the future.  That, and you all playing each week, made this module possible.
