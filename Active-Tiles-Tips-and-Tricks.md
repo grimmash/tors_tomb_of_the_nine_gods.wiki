@@ -99,6 +99,20 @@ I have two active tiles here for the GM to click. One will open/close the door t
 
 ## Level 3: Vault of Reflection
 
+<details>
+<summary>39. Golem Pit</summary>
+<br>
+For this area, I got a little fancy with how I set stuff up, even though it's not needed. I have it where double clicking a rotating statue does the following:
+
+1. It shows a dialog to the GM only, asking if I want to rotate, with Yes Goto "yes" and No Goto "no"
+2. There is a landing for "yes"
+3. The tile is altered, setting "rotation" to "60"
+4. There is a landing for "no" that stops when reached in code
+5. The tile is altered, setting "rotation" to "0"
+
+This gives you a popup dialog for you to have a statue rotate, then run it again to "spring back". Now, you could have it so it automatically returns back to 0 rotation after a set amount of time, but I wanted to account for the possibility of characters "not letting it rotate back".
+</details>
+
 ## Level 4: Chambers of Horror
 
 ## Level 5: Gears of Hate
