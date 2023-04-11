@@ -384,3 +384,11 @@ new Sequence()
      .rotateIn(233, 2000,{ease: "linear"})
    .play();
 ```
+
+# v10 Potential Fix
+From Masterhawk on v10: I'm currently using V10 right now and have the Tomb Working. Until vehicles and mechanisms gets updated though, you have to use this pull request (also attached as a zip) https://github.com/grandseiken/foundryvtt-vehicles-and-mechanisms/pull/18 since the dev hasn't updated it yet (all he needs to do is accepted that PR) and the rotating gears macro wants this line
+
+let cog2IR = cog2d.document.data.rotation;
+
+changed to
+let cog2IR = cog2d.document.rotation;
